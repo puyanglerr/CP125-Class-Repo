@@ -1,7 +1,13 @@
 # Lab 02 Exercise 1: Mall Parking
-
 import math
+def times_to_minutes(minute, hour):
+    entry_hour = (hour * 60) + minute
+    exit_hour = (hour * 60) + minute
+    minute_parked = exit_hour - entry_hour
 
+    return (minute_parked)
+
+def calculate_parking_fee()
 # Car 1
 plate1 = "WXY 1234"
 entry_hour1 = 8
